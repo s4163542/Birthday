@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-labelledby="title description">
+  <title id="title">A sunny field of sunflowers</title>
+  <desc id="description">Golden sunflowers blooming in a green field under a warm blue sky.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9dce1"/>
+      <stop offset="1" stop-color="#fff0bd"/>
+    </linearGradient>
+    <linearGradient id="field" x2="0" y2="1">
+      <stop stop-color="#a8bd69"/>
+      <stop offset="1" stop-color="#657d45"/>
+    </linearGradient>
+    <linearGradient id="petal" x2="0" y2="1">
+      <stop stop-color="#ffe778"/>
+      <stop offset="1" stop-color="#efa923"/>
+    </linearGradient>
+    <g id="bloom">
+      <g fill="url(#petal)" stroke="#e8a12c" stroke-width="1">
+        <ellipse cy="-27" rx="9" ry="24"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(22.5)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(45)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(67.5)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(90)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(112.5)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(135)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(157.5)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(180)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(202.5)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(225)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(247.5)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(270)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(292.5)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(315)"/>
+        <ellipse cy="-27" rx="9" ry="24" transform="rotate(337.5)"/>
+      </g>
+      <circle r="18" fill="#593b28"/>
+      <circle r="13" fill="#77502f"/>
+      <g fill="#e1ae55">
+        <circle cx="-6" cy="-4" r="1.5"/><circle cx="2" cy="-8" r="1.4"/>
+        <circle cx="8" cy="-2" r="1.5"/><circle cx="-3" cy="5" r="1.4"/>
+        <circle cx="5" cy="7" r="1.3"/><circle cx="-9" cy="2" r="1.2"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="760" height="480" fill="url(#sky)"/>
+  <circle cx="625" cy="82" r="43" fill="#fff3c9" opacity=".8"/>
+  <path d="M0 278Q130 238 250 274T500 263T760 250V480H0Z" fill="#bdc987"/>
+  <path d="M0 330Q180 278 350 321T760 298V480H0Z" fill="url(#field)"/>
+  <g fill="none" stroke="#547548" stroke-linecap="round" stroke-width="8">
+    <path d="M101 466Q111 305 105 145"/><path d="M235 465Q230 290 247 103"/>
+    <path d="M368 474Q372 310 380 135"/><path d="M525 470Q514 315 530 155"/>
+    <path d="M669 474Q656 310 665 124"/><path d="M34 475Q51 365 68 257"/>
+    <path d="M309 478Q300 380 302 240"/><path d="M452 474Q459 377 458 251"/>
+    <path d="M590 475Q579 370 584 252"/><path d="M177 479Q168 374 175 244"/>
+  </g>
+  <g fill="#779457">
+    <path d="M110 358Q61 317 43 340Q68 382 110 370Z"/><path d="M103 305Q150 265 170 288Q148 326 105 319Z"/>
+    <path d="M232 340Q181 299 161 323Q184 364 232 352Z"/><path d="M239 280Q286 238 306 263Q282 302 238 294Z"/>
+    <path d="M371 382Q319 340 299 366Q324 406 371 394Z"/><path d="M373 320Q426 278 445 303Q418 342 374 334Z"/>
+    <path d="M520 367Q471 327 449 351Q474 392 520 380Z"/><path d="M522 299Q570 260 590 284Q564 323 521 313Z"/>
+    <path d="M663 369Q614 328 592 353Q617 393 663 381Z"/><path d="M659 301Q706 260 726 285Q700 324 658 315Z"/>
+    <path d="M61 420Q26 389 10 409Q29 441 61 432Z"/><path d="M301 429Q263 397 246 419Q266 451 301 440Z"/>
+    <path d="M456 421Q419 389 401 412Q421 443 456 432Z"/><path d="M584 426Q547 394 529 417Q549 448 584 437Z"/>
+    <path d="M175 421Q139 389 121 411Q141 443 175 432Z"/>
+  </g>
+  <g>
+    <use href="#bloom" transform="translate(105 145) scale(.82)"/>
+    <use href="#bloom" transform="translate(247 103) scale(1.02)"/>
+    <use href="#bloom" transform="translate(380 135) scale(.9)"/>
+    <use href="#bloom" transform="translate(530 155) scale(.92)"/>
+    <use href="#bloom" transform="translate(665 124) scale(.98)"/>
+    <use href="#bloom" transform="translate(68 257) scale(.78)"/>
+    <use href="#bloom" transform="translate(175 244) scale(.9)"/>
+    <use href="#bloom" transform="translate(302 240) scale(1.02)"/>
+    <use href="#bloom" transform="translate(458 251) scale(.96)"/>
+    <use href="#bloom" transform="translate(584 252) scale(.88)"/>
+  </g>
+  <path d="M0 449Q113 426 220 450T444 444T760 442V480H0Z" fill="#526f42" opacity=".7"/>
+  <g fill="#f3d87c" opacity=".9">
+    <circle cx="45" cy="315" r="3"/><circle cx="195" cy="300" r="3"/>
+    <circle cx="337" cy="347" r="3"/><circle cx="493" cy="327" r="3"/>
+    <circle cx="633" cy="338" r="3"/><circle cx="720" cy="374" r="3"/>
+  </g>
+</svg>
